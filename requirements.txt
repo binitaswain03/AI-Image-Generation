@@ -1,0 +1,9 @@
+streamlit>=1.20
+torch>=1.12
+diffusers>=0.10.0
+transformers>=4.30
+accelerate
+safetensors
+ftfy
+huggingface-hub
+Pillow
